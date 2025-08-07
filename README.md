@@ -64,7 +64,7 @@
 
 | Platform | Link |
 |---------|------|
-| 🔗 LinkedIn | [Akshay Kumar](https://www.linkedin.com/in/akshay-kumar-532251280) |
+| 🔗 LinkedIn | [Akshay Kumar](https://www.linkedin.com/in/akshaykumar295) |
 | 🧠 LeetCode | [22P31A1242](https://leetcode.com/u/22P31A1242/) |
 | 💻 CodeChef | [akshaykumar_29](https://www.codechef.com/users/akshaykumar_29) |
 | 🎯 HackerRank | [Akshay](https://www.hackerrank.com/profile/akshaykumar_29) |
