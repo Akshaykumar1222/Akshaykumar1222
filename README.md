@@ -36,7 +36,7 @@
 - **Languages**: Java, Python, JavaScript (Basics), SQL
 - **Cloud Platforms**: AWS, IBM Cloud
 - **Tools & Frameworks**: Git, GitHub, Flask, MySQL, Postman, VS Code
-- **Concepts**: OOP, REST APIs, DSA, NLP, Agile, System Design Basics
+- **Concepts**: OOP, REST APIs, DSA, NLP, Agile, System Design Basics,Operating System,DBMS
 
 ---
 
